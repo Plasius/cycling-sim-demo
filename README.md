@@ -13,7 +13,7 @@
 Needs Python 3 and Chrome or Edge (Web Bluetooth).
 
 ```bash
-git clone <this repo> && cd cycling-sim
+git clone https://github.com/Plasius/cycling-sim-demo.git && cd cycling-sim-demo
 python3 serve.py            # serves http://localhost:8123
 ```
 
