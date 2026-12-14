@@ -1,0 +1,12 @@
+# Local secrets: your own Google Maps key (see config.example.json)
+config.local.json
+# Personal ride data written by the local server
+*.jsonl
+usage.json
+last-ride.html
+# Build output
+__pycache__/
+desktop-app/node_modules/
+desktop-app/dist/
+desktop-app/sim-root.json
+.DS_Store
